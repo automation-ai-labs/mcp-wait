@@ -3,6 +3,10 @@
 
 A simple MCP server that provides waiting functionality to pause until other tasks finish.
 
+<a href="https://glama.ai/mcp/servers/@automation-ai-labs/mcp-wait">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@automation-ai-labs/mcp-wait/badge" alt="MCP-Wait MCP server" />
+</a>
+
 ## Features
 
 - Wait for a specified number of seconds
@@ -87,4 +91,3 @@ Example:
 ```
 
 This will wait for 5 seconds and report progress during the wait.
-
